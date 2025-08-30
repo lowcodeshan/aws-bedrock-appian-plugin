@@ -1,0 +1,33 @@
+# Sample prompts for AWS Bedrock Client
+# Lines starting with # are comments and will be ignored
+# Empty lines are also ignored
+
+# Simple questions
+Hello, how are you today?
+
+# Technical explanations
+Explain quantum computing in simple terms that a 10-year-old could understand.
+
+# Creative writing
+Write a short haiku about artificial intelligence.
+
+# Problem solving
+What are the main advantages and disadvantages of renewable energy sources?
+
+# Code-related
+Explain the difference between machine learning and deep learning.
+
+# Conversational
+What would you recommend for someone who wants to learn programming for the first time?
+
+# Analysis
+Compare and contrast the programming languages Python and Java.
+
+# Creative tasks
+Write a brief story about a robot learning to paint.
+
+# Educational content
+What are the key principles of sustainable development?
+
+# Technical deep dive
+How do neural networks process and learn from data?

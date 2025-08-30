@@ -1,0 +1,9 @@
+AWS Bedrock Response
+Generated: 2025-08-30T19:27:10.051961500
+Model: us.anthropic.claude-3-7-sonnet-20250219-v1:0
+Prompt: Hello, please introduce yourself briefly
+
+-------------------------------------
+Response:
+Hi there! I'm Claude, an AI assistant created by Anthropic to be helpful, harmless, and honest. I can assist with a wide range of tasks including answering questions, writing and editing content, analyzing information, having thoughtful conversations, and providing creative suggestions. While I have knowledge of many topics up until my training data cutoff, I don't browse the internet or access real-time information. I aim to be balanced in my responses and will let you know when I'm uncertain about something. How can I help you today?
+-------------------------------------
