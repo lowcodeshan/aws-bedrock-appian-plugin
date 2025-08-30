@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appian-plugin key="com.example.plugins.awsbedrock" name="AWS Bedrock Integration">
+    <plugin-info>
+        <version>1.0.0</version>
+        <description>Smart Service Plugin for AWS Bedrock API integration with Appian</description>
+        <vendor name="Example Corporation" url="https://example.com" />
+        <application-version min="25.0" max="25.3"/>
+        <java-version min="11"/>
+    </plugin-info>
+
+    <smart-service-module key="aws-bedrock-service" name="AWS Bedrock Service">
+        <smart-service key="aws-bedrock-invoke" name="Invoke AWS Bedrock">
+            <description>Invokes AWS Bedrock API to generate AI responses using various models</description>
+            <class>com.example.plugins.awsbedrock.AWSBedrockService</class>
+            <category>AI &amp; Machine Learning</category>
+            <icon>bedrock-icon</icon>
+        </smart-service>
+    </smart-service-module>
+
+    <enumerations>
+        <enumeration key="bedrock-model-type" name="Bedrock Model Type">
+            <description>Available AWS Bedrock model types</description>
+            <values>
+                <value key="anthropic.claude-3-sonnet-20240229-v1:0" name="Claude 3 Sonnet"/>
+                <value key="anthropic.claude-3-haiku-20240307-v1:0" name="Claude 3 Haiku"/>
+                <value key="meta.llama-3-8b-instruct-v1:0" name="Llama 3 8B Instruct"/>
+                <value key="meta.llama-3-70b-instruct-v1:0" name="Llama 3 70B Instruct"/>
+                <value key="amazon.titan-text-express-v1" name="Titan Text Express"/>
+            </values>
+        </enumeration>
+    </enumerations>
+</appian-plugin>

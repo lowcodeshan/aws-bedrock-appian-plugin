@@ -1,0 +1,4 @@
+com\example\client\ResponseFormatter.class
+com\example\client\ClientConfiguration.class
+com\example\plugins\awsbedrock\AWSBedrockService.class
+com\example\client\SimpleBedrockClient.class
